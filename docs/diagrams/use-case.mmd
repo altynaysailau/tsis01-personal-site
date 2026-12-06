@@ -1,0 +1,15 @@
+flowchart LR
+  V((Visitor))
+  A((Author: Altynay))
+  subgraph Site["Personal website"]
+    UC1([View home page])
+    UC2([Switch language KZ/RU/EN])
+    UC3([Browse education & courses])
+    UC4([Open projects])
+    UC5([Send message via form])
+    UC6([Read privacy statement])
+    UC7([Update content & deploy])
+  end
+  V --> UC1 & UC2 & UC3 & UC4 & UC5 & UC6
+  A --> UC7
+  UC5 -. include .-> UC8([Validate input])

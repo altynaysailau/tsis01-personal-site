@@ -1,0 +1,20 @@
+flowchart TB
+  subgraph Host["InfinityFree: htdocs/ (HTTPS)"]
+    HT[".htaccess: HTTPS redirect, 404, headers"]
+    IDX["index.html: semantic markup + data-i18n"]
+    PRV[privacy.html]
+    E404[404.html]
+    subgraph Assets["assets/"]
+      CSS[css/style.css]
+      CFG["js/config.js: public contact links"]
+      I18N["js/i18n.js: kk / ru / en dictionary"]
+      APP["js/app.js: LanguageSwitcher, NavMenu, ContactForm"]
+      IMG[img/avatar.webp]
+    end
+  end
+  Browser[[Visitor browser]] -->|GET over HTTPS| HT
+  HT --> IDX & PRV & E404
+  IDX --> CSS & APP & IMG
+  APP --> I18N & CFG
+  APP --> LS[(localStorage: lang)]
+  APP -->|mailto:| Mail[[Visitor email app]]

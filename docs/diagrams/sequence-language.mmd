@@ -1,0 +1,20 @@
+sequenceDiagram
+  actor U as Visitor
+  participant B as Browser
+  participant App as app.js
+  participant I as i18n.js
+  participant LS as localStorage
+  U->>B: open https://altynay-sailau.freedev.app
+  B->>App: DOMContentLoaded
+  App->>App: lang = ?lang= from URL
+  alt no URL param
+    App->>LS: getItem("lang")
+    LS-->>App: saved value or null
+  end
+  App->>App: fallback navigator.language, else "kk"
+  App->>I: I18N[lang]
+  I-->>App: strings
+  App->>B: textContent of [data-i18n], html lang, title, meta description
+  U->>App: click "EN"
+  App->>LS: setItem("lang","en")
+  App->>B: re-render text, aria-pressed
