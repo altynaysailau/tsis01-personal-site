@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+  <title>Алтынай Сайлау — жеке сайт</title>
+  <meta name="description" content="ҚБТУ «Ақпараттық жүйелер» мамандығының студенті Алтынай Сайлаудың жеке сайты: білім, курстар, тәжірибе, жобалар және жоспарлар.">
+  <meta name="theme-color" content="#0f6e66">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip" href="#main" data-i18n="skip">Негізгі мазмұнға өту</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" data-i18n-attr="aria-label:brand.label" aria-label="Басты бетке">AS<span aria-hidden="true">.</span></a>
+      <nav id="site-nav" class="nav" data-i18n-attr="aria-label:nav.label" aria-label="Негізгі навигация">
+        <ul>
+          <li><a href="#education" data-i18n="nav.education">Білім</a></li>
+          <li><a href="#courses" data-i18n="nav.courses">Курстар</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Тәжірибе</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Жобалар</a></li>
+          <li><a href="#interests" data-i18n="nav.interests">Қызығушылықтар</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Жоспарлар</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Байланыс</a></li>
+        </ul>
+      </nav>
+      <div class="lang" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Тілді таңдау">
+        <button type="button" data-lang="kk" lang="kk" aria-pressed="true">KZ</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:menu.open" aria-label="Мәзірді ашу/жабу">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="hero.greet">Сәлем, мен —</p>
+          <h1 data-i18n="hero.name">Алтынай Сайлау</h1>
+          <p class="role" data-i18n="hero.role">ҚБТУ, «Ақпараттық жүйелер» мамандығының 3-курс студенті</p>
+          <p class="intro" data-i18n="hero.intro">Веб-әзірлеуді, компьютерлік желілерді және киберқауіпсіздікті оқимын. Болашақта деректер талдаушысы (Data Analyst) болуды жоспарлаймын.</p>
+          <p class="cta">
+            <a class="btn btn-primary" href="#experience" data-i18n="hero.cta1">Тәжірибем</a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.cta2">Байланысу</a>
+          </p>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/img/avatar.webp" width="320" height="320" alt="Алтынай Сайлаудың портреті" data-i18n-attr="alt:hero.photoAlt">
+        </figure>
+      </div>
+    </section>
+
+    <section id="education" class="section reveal" aria-labelledby="edu-h">
+      <div class="wrap">
+        <h2 id="edu-h" data-i18n="edu.title">Білім</h2>
+        <ol class="timeline">
+          <li>
+            <h3 data-i18n="edu.kbtu.name">Қазақстан-Британ техникалық университеті (ҚБТУ)</h3>
+            <p class="muted" data-i18n="edu.kbtu.meta">Бакалавриат · «Ақпараттық жүйелер» · 3-курс</p>
+          </li>
+          <li>
+            <h3 data-i18n="edu.school.name">Алматы қаласындағы №15 мектеп</h3>
+            <p class="muted" data-i18n="edu.school.meta">Жалпы орта білім</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="courses" class="section alt reveal" aria-labelledby="courses-h">
+      <div class="wrap">
+        <h2 id="courses-h" data-i18n="courses.title">Оқыған пәндер</h2>
+        <p class="lead" data-i18n="courses.lead">ҚБТУ-да өткен негізгі курстар.</p>
+        <ul class="grid cards">
+          <li class="card"><h3 data-i18n="c.java.t">Java тіліндегі ОБП</h3><p data-i18n="c.java.d">Кластар, мұрагерлік, полиморфизм, интерфейстер және коллекциялар.</p></li>
+          <li class="card"><h3 data-i18n="c.ads.t">Алгоритмдер және деректер құрылымдары</h3><p data-i18n="c.ads.d">Сұрыптау, іздеу, графтар, ағаштар және алгоритм күрделілігін бағалау.</p></li>
+          <li class="card"><h3 data-i18n="c.arch.t">Компьютер архитектурасы</h3><p data-i18n="c.arch.d">Процессор, жад иерархиясы және деректердің машиналық деңгейде берілуі.</p></li>
+          <li class="card"><h3 data-i18n="c.net.t">Компьютерлік желілер</h3><p data-i18n="c.net.d">OSI және TCP/IP модельдері, IP-адрестеу, маршрутизация; Cisco Packet Tracer-дегі зертханалық жұмыстар.</p></li>
+          <li class="card"><h3 data-i18n="c.se.t">Бағдарламалық инженерия</h3><p data-i18n="c.se.d">Талаптар, UML (PlantUML), тестілеу және Agile процесі.</p></li>
+          <li class="card"><h3 data-i18n="c.audit.t">IT-аудит және басқару</h3><p data-i18n="c.audit.d">IT-процестерді бақылау, тәуекелдерді бағалау және IT-басқару негіздері.</p></li>
+          <li class="card"><h3 data-i18n="c.sec.t">Киберқауіпсіздік негіздері</h3><p data-i18n="c.sec.d">OWASP Top 10 және веб-осалдықтар; OWASP Juice Shop пен PortSwigger-дегі практика.</p></li>
+          <li class="card"><h3 data-i18n="c.web.t">Веб-әзірлеу: Angular, TypeScript, Django</h3><p data-i18n="c.web.d">Компоненттік фронтенд және REST API негізіндегі бэкенд.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="section reveal" aria-labelledby="exp-h">
+      <div class="wrap">
+        <h2 id="exp-h" data-i18n="exp.title">Тәжірибе</h2>
+        <article class="exp">
+          <h3 data-i18n="exp.role">Trainee Developer — Magnum M-Novelty</h3>
+          <p data-i18n="exp.d">Пайдаланушыларды басқаруға арналған веб-қосымшаны әзірлеуге қатыстым: компоненттік тәсіл, REST API, Git және Jira арқылы командалық жұмыс.</p>
+        </article>
+        <h3 class="sub" data-i18n="tools.title">Құралдар мен технологиялар</h3>
+        <ul class="chips">
+          <li>Java</li><li>TypeScript</li><li>Angular</li><li>Django</li><li>REST API</li>
+          <li>Git</li><li>Jira</li><li>PlantUML</li><li>Cisco Packet Tracer</li>
+          <li>IntelliJ IDEA</li><li>WebStorm</li><li>Bolt</li><li>macOS</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt reveal" aria-labelledby="proj-h">
+      <div class="wrap">
+        <h2 id="proj-h" data-i18n="proj.title">Жобалар</h2>
+        <p class="lead" data-i18n="proj.lead">Сілтемелер тек жариялау қауіпсіз болған жағдайда ғана беріледі.</p>
+        <ul class="grid cards">
+          <li class="card"><h3 data-i18n="p.users.t">Пайдаланушыларды басқару қосымшасы</h3><p data-i18n="p.users.d">Тағылымдамадағы жоба. Код компанияға тиесілі, сондықтан сілтеме жарияланбайды.</p><p class="tags">REST API · Git · Jira</p></li>
+          <li class="card"><h3 data-i18n="p.sec.t">Веб-қауіпсіздік практикасы</h3><p data-i18n="p.sec.d">OWASP Juice Shop пен PortSwigger Web Security Academy-дегі оқу осалдықтарын талдау — тек оқу ортасында.</p><p class="tags">OWASP Top 10 · Juice Shop · PortSwigger</p></li>
+          <li class="card"><h3 data-i18n="p.net.t">Желілік зертханалар</h3><p data-i18n="p.net.d">Cisco Packet Tracer-де желі топологияларын құру және баптау.</p><p class="tags">Cisco Packet Tracer</p></li>
+          <li class="card"><h3 data-i18n="p.site.t">Осы сайт</h3><p data-i18n="p.site.d">Vibe-coding арқылы ИИ көмегімен жасалған үш тілді сайт: талаптар, UML, тесттер және деплой құжатталған.</p><p class="tags">HTML · CSS · JavaScript · InfinityFree</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="interests" class="section reveal" aria-labelledby="int-h">
+      <div class="wrap">
+        <h2 id="int-h" data-i18n="int.title">Қызығушылықтар мен белсенділік</h2>
+        <ul class="grid three">
+          <li><h3 data-i18n="int.abroad.t">Шетелдегі мүмкіндіктер</h3><p data-i18n="int.abroad.d">Жазғы жұмыс сапарларына дайындалу және шетелдегі мүмкіндіктерді іздеу тәжірибем бар (мысалы, Чикаго).</p></li>
+          <li><h3 data-i18n="int.sec.t">Веб-қауіпсіздік</h3><p data-i18n="int.sec.d">PortSwigger және Juice Shop тапсырмаларын талдау арқылы осалдықтардың қалай жұмыс істейтінін түсінуге қызығамын.</p></li>
+          <li><h3 data-i18n="int.data.t">Деректер</h3><p data-i18n="int.data.d">Деректерді талдау және визуализация — болашақ мамандығым.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="plans" class="section alt reveal" aria-labelledby="plans-h">
+      <div class="wrap">
+        <h2 id="plans-h" data-i18n="plans.title">Жоспарлар</h2>
+        <ol class="steps">
+          <li><h3 data-i18n="plan.1.t">Жақын арада</h3><p data-i18n="plan.1.d">SQL, Python (pandas) және деректерді визуализациялауды тереңірек меңгеру.</p></li>
+          <li><h3 data-i18n="plan.2.t">Оқу</h3><p data-i18n="plan.2.d">ҚБТУ-дағы бакалавриатты аяқтап, деректер бойынша жобалардан портфолио жинау.</p></li>
+          <li><h3 data-i18n="plan.3.t">Мансап</h3><p data-i18n="plan.3.d">Деректер талдаушысы болу: IT-аудит пен инженерия тәжірибесін деректерге негізделген шешімдермен біріктіру.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal" aria-labelledby="contact-h">
+      <div class="wrap contact">
+        <div>
+          <h2 id="contact-h" data-i18n="contact.title">Байланыс</h2>
+          <p class="lead" data-i18n="contact.lead">Тағылымдама мен оқу бойынша ұсыныстарға ашықпын. Форма сіздің пошта қосымшаңызды ашады — деректер сайтта сақталмайды.</p>
+          <div id="contact-links-block">
+            <h3 class="sub" data-i18n="contact.links">Кәсіби сілтемелер</h3>
+            <ul id="contact-links" class="links"></ul>
+          </div>
+        </div>
+        <form id="contact-form" class="form" novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="form.name">Атыңыз</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="f-name-err">
+            <p id="f-name-err" class="error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="form.email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="f-email-err">
+            <p id="f-email-err" class="error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-message" data-i18n="form.message">Хабарлама</label>
+            <textarea id="f-message" name="message" rows="5" maxlength="1000" required aria-describedby="f-message-err"></textarea>
+            <p id="f-message-err" class="error" aria-live="polite"></p>
+          </div>
+          <button class="btn btn-primary" type="submit" data-i18n="form.send">Жіберу</button>
+          <p id="form-status" class="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p data-i18n="footer.copy">© 2026 Алтынай Сайлау</p>
+      <p><span data-i18n="footer.note">Cookie және аналитика жоқ.</span> <a href="privacy.html" data-i18n="footer.privacy">Құпиялылық</a></p>
+    </div>
+  </footer>
+</body>
+</html>
